@@ -1,6 +1,9 @@
 /**
  * @file test_q15_conversions.cpp
  * @brief Tests for Q15 type and conversions
+ *
+ * SPDX-License-Identifier: MIT
+ * Copyright (c) 2025-2026 Mat McGowan
  */
 
 #include <doctest.h>

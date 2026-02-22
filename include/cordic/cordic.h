@@ -1,12 +1,12 @@
 /**
  * @file cordic.h
- * @brief Fixed-point math library for orientation classification
+ * @brief Fixed-point math library wrapping libfixmath
  *
- * Wraps libfixmath (Q16.16) and provides:
- * - Q15 type and conversion utilities for BHI385 quaternion compatibility
- * - All libfixmath functions (fix16_atan2, fix16_sqrt, fix16_sin, etc.)
+ * Provides Q15 type system with saturation arithmetic and
+ * Q15 <-> Q16.16 <-> float conversions.
  *
- * MIT License
+ * SPDX-License-Identifier: MIT
+ * Copyright (c) 2025-2026 Mat McGowan
  */
 
 #ifndef CORDIC_H

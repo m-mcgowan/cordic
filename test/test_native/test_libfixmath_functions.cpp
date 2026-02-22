@@ -1,6 +1,9 @@
 /**
  * @file test_libfixmath_functions.cpp
  * @brief Tests to verify libfixmath functions work as expected
+ *
+ * SPDX-License-Identifier: MIT
+ * Copyright (c) 2025-2026 Mat McGowan
  */
 
 #include <doctest.h>
