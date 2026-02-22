@@ -1,0 +1,22 @@
+{
+  "name": "cordic",
+  "version": "0.1.0",
+  "description": "Fixed-point math library wrapping libfixmath (Q15/Q16.16 types and conversions)",
+  "keywords": ["cordic", "fixed-point", "esp32", "ulp", "math", "libfixmath", "q15"],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/m-mcgowan/cordic.git"
+  },
+  "frameworks": "*",
+  "platforms": "*",
+  "dependencies": {
+    "libfixmath": "https://github.com/PetteriAimonen/libfixmath.git"
+  },
+  "build": {
+    "includeDir": "include",
+    "flags": [
+      "-DFIXMATH_NO_CACHE"
+    ]
+  }
+}
